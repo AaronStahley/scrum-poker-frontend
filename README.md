@@ -29,7 +29,7 @@ Scrum Poker (also known as Planning Poker) is an agile estimation technique wher
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 24.12+
 - npm or yarn
 - A Firebase project with Authentication, Firestore and the Realtime Database enabled
 
